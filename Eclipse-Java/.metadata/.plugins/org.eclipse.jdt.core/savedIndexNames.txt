@@ -1,0 +1,6 @@
+INDEX VERSION 1.131+C:\Users\ferreira.caua\Documents\Workspace-4p-main\Workspace-4p-main\Eclipse-Java\.metadata\.plugins\org.eclipse.jdt.core
+3466308730.index
+1865797976.index
+2348274709.index
+1466198104.index
+1191763373.index
